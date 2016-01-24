@@ -16,5 +16,6 @@
 * дополнительные теги - tags
 * дополнительная информация - rich text
 
-
 Теги и вообще категоризацию делать с помощью [этого](http://radiac.net/projects/django-tagulous/documentation/introduction/#features)
+
+Редактор [вот этот](https://github.com/django-ckeditor/django-ckeditor/blob/master/README.rst)
